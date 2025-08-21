@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Essence Luxe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-main flex justify-between items-center py-4">
+                <a href="index.html" class="logo">Essence Luxe</a>
+                <div class="flex items-center gap-2">
+                    <a href="index.html" class="btn btn-outline">← Voltar</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-20">
+        <div class="container">
+            <div class="max-w-2xl mx-auto">
+                <div class="card">
+                    <div class="card-header text-center">
+                        <h1 class="mb-4">👤 Criar Conta</h1>
+                        <p class="text-muted-foreground">Preencha os dados para criar sua conta</p>
+                    </div>
+                    <div class="card-content">
+                        <form class="space-y-6">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="form-label">Nome *</label>
+                                    <input type="text" class="form-input" placeholder="Seu nome">
+                                </div>
+                                <div>
+                                    <label class="form-label">Sobrenome *</label>
+                                    <input type="text" class="form-input" placeholder="Seu sobrenome">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="form-label">E-mail *</label>
+                                <input type="email" class="form-input" placeholder="seu@email.com">
+                            </div>
+                            <div>
+                                <label class="form-label">CPF *</label>
+                                <input type="text" class="form-input" placeholder="000.000.000-00">
+                            </div>
+                            <div>
+                                <label class="form-label">Telefone *</label>
+                                <input type="tel" class="form-input" placeholder="(11) 99999-9999">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="form-label">Senha *</label>
+                                    <input type="password" class="form-input" placeholder="Mínimo 8 caracteres">
+                                </div>
+                                <div>
+                                    <label class="form-label">Confirmar Senha *</label>
+                                    <input type="password" class="form-input" placeholder="Confirme sua senha">
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Criar Conta</button>
+                            <div class="text-center">
+                                <p class="text-muted-foreground">
+                                    Já tem uma conta? <a href="#" class="text-primary">Fazer Login</a>
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Essence Luxe. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
